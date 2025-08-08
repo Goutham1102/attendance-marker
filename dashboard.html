@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard - Attendance App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="dashboard-container">
+    <div class="dashboard-box">
+      <h2>Welcome, <span id="usernameDisplay">User</span> 👋</h2>
+      <p class="date">Today is <span id="todayDate"></span></p>
+
+      <button class="mark-btn" id="markAttendanceBtn">✅ Mark Attendance</button>
+
+      <p id="markStatus" class="success-msg"></p>
+
+      <div class="link-box">
+        <a href="attendance.html">📅 View Attendance Records</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f2f4f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+/* Shared container for login and register */
+.container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+/* Login/Register Box */
+.login-box {
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+form input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+form input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+.note {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.note a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+/* Success / error messages */
+.success-msg {
+  margin-top: 10px;
+  color: #28a745;
+  font-weight: 500;
+}
+
+/* Dashboard page styles */
+.dashboard-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f2f4f8;
+}
+
+.dashboard-box {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.dashboard-box h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.date {
+  margin-bottom: 20px;
+  color: #666;
+  font-size: 15px;
+}
+
+.mark-btn {
+  padding: 12px 20px;
+  background-color: #28a745;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.mark-btn:hover {
+  background-color: #218838;
+}
+
+.link-box {
+  margin-top: 25px;
+}
+
+.link-box a {
+  text-decoration: none;
+  color: #007bff;
+  font-size: 15px;
+}
+
+/* Attendance page styles */
+.attendance-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  background-color: #f2f4f8;
+  min-height: 100vh;
+}
+
+.attendance-box {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 600px;
+}
+
+.attendance-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.attendance-table th,
+.attendance-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.attendance-table th {
+  background-color: #f9fafb;
+  color: #333;
+}
+
+.attendance-table td {
+  font-size: 15px;
+}
+
+.attendance-table td.present {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.attendance-table td.absent {
+  color: #dc3545;
+  font-weight: bold;
+}
